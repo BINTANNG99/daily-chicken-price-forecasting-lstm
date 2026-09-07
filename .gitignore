@@ -1,0 +1,36 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Input data
+*.xlsx
+*.xls
+
+# Generated model and scaler artifacts
+*.keras
+*.h5
+*.pkl
+*.joblib
+
+# Generated experiment outputs
+training_history.csv
+forecast_*.csv
+evaluasi_model.json
+best_config.json
+
+# Environment / secrets
+.env
+.env.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
