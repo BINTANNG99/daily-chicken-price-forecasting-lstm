@@ -1,0 +1,13 @@
+desktop.ini
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.csv
+*.xlsx
+*.pkl
+*.h5
+*.pth
+*.pt
+*.safetensors
